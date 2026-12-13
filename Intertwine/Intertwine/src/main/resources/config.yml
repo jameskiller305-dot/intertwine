@@ -1,0 +1,21 @@
+# Multiplies all ability and ultimate damage
+damage-multiplier: 1.0
+# true = only player kills give Soulrender charges
+soul-charges-players-only: false
+fate-passive-cooldown: 180
+# seconds
+cooldowns:
+  frozendeath: { ability: 25, ultimate: 120 }
+  bloodreaver: { ability: 20, ultimate: 100 }
+  starfall: { ability: 15, ultimate: 110 }
+  soulrender: { ability: 20, ultimate: 100 }
+  tempest: { ability: 20, ultimate: 120 }
+  phantoms_grasp: { ability: 18, ultimate: 110 }
+  sunbreaker: { ability: 18, ultimate: 110 }
+  gravekeeper: { ability: 25, ultimate: 120 }
+  leviathan: { ability: 20, ultimate: 120 }
+  blackout: { ability: 20, ultimate: 110 }
+  worldsplitter: { ability: 25, ultimate: 130 }
+  seraphim: { ability: 18, ultimate: 110 }
+  doombringer: { ability: 20, ultimate: 120 }
+  fateweaver: { ability: 30, ultimate: 150 }

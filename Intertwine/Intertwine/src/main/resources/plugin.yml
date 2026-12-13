@@ -1,0 +1,13 @@
+name: Intertwine
+version: 1.0.0
+main: me.intertwine.IntertwinePlugin
+api-version: '1.21.11'
+commands:
+  intertwine:
+    description: Intertwine weapons
+    usage: /intertwine <list|give <player> <weapon|all>|reload>
+    aliases: [it]
+    permission: intertwine.admin
+permissions:
+  intertwine.admin:
+    default: op
